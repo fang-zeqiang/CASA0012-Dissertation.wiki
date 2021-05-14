@@ -1,6 +1,6 @@
 For our next meeting: 
  
-~A/ Please book a slot for our next meeting on 18/19 May, 2-4pm UK time, using https://maxnathan.youcanbook.me. ~
+~A/ Please book a slot for our next meeting on 18/19 May, 2-4pm UK time, using https://maxnathan.youcanbook.me.~
  
 B/ Overview document - before our next meeting, please draft a 1-2 page overview doc. This should build on your proposal form and today's meeting, and should include: 
  
