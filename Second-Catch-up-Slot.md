@@ -1,3 +1,17 @@
+# Identify the tech cluster
+
+Yes we can recognise the tech cluster!
+
+|sic_name|sic_code_2007(5 digitals)|
+|--|--:|
+|1|2|
+
+you can access this [link](https://www.ons.gov.uk/businessindustryandtrade/business/businessinnovation/articles/londonanalysis/2015-02-13/2015-02-13/relateddata)
+
+
+
+---
+
 For our next meeting: 
  
 ~A/ Please book a slot for our next meeting on 18/19 May, 2-4pm UK time, using https://maxnathan.youcanbook.me.~
