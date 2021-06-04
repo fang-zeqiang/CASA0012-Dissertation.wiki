@@ -36,7 +36,7 @@ per our last meeting, you should start building references (using zotero, endnot
 
 # For our next meeting
 
-A/ Please book a slot for our third meeting on 15/16 June, 2-4pm UK time, using https://maxnathan.youcanbook.me. 
+A/ Please book a slot for our third meeting on **15/16 June**, 2-4pm UK time, using https://maxnathan.youcanbook.me. 
 
 B/ Lit review - as above, do a first draft of your lit review section. 
 
@@ -46,10 +46,10 @@ D/ Exploratory data analysis - as above, code a workflow that reads in and trans
 
 * A map of tech industry clusters by location quotients [i.e. the spatial distribution of LQS across e.g. local authorities or MSOAs for the set of tech industry SICs you are using]
 
-* A map of tech industry clusters by DB-Scan or similar [again using the tech industry SICs]
+* A map of tech industry clusters by DB-Scan or similar [again using the tech industry **SICs**]
 
-As we discussed, you have different quality location info in OC1-3, so I would try implementing the maps for each of the samples and see how they compare for the same clustering method. This would mean generating 6 maps, one for each clustering method across the three samples. 
+As we discussed, you have different quality location info in **OC1-3**, so I would try implementing the maps for each of the samples and see how they compare for the same clustering method. This would mean generating 6 maps, one for each clustering method across the three samples. 
 
 Once we see what the distribution of activity looks like, we can then turn to the firm dynamics in the clusters we think are most important. 
 
-Please send anything you want me to look at to me *by 9 June* if possible. No worries if it's later, but I'll have less time to think about it before the meeting. 
+Please send anything you want me to look at to me **by 9 June** if possible. No worries if it's later, but I'll have less time to think about it before the meeting. 
