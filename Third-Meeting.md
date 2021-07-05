@@ -16,7 +16,12 @@ Max
 
 Actions for next time: 
 
-A/ Research question and design - as we discussed, it seems unlikely that you'll be able to identify firms that are movers in the OC data. So I would suggest shifting focus to look at 'tech cluster dynamics', especially entry / exit / churn patterns. As we discussed, if very few of the firms in your data have exited, then you'll want to focus on entry patterns.  Based on some of the literature I suggested last time, have a think about research questions. I suggested some of these in my email from our May meeting. 
+A/ Research question and design: 
+as we discussed, it seems unlikely that you'll be able to identify firms that are movers in the OC data. 
+So I would suggest shifting focus to look at 'tech cluster dynamics', especially entry / exit / churn patterns. 
+As we discussed, if very few of the firms in your data have exited, then you'll want to focus on entry patterns.  
+Based on some of the literature I suggested last time, have a think about research questions. 
+I suggested some of these in my email from our May meeting. 
 
   
 B/ Measuring dynamics - to recap our discussion: 
