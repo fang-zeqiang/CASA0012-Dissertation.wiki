@@ -48,7 +48,7 @@ The London house price OR business rent price can also be a variables in explori
 
 Python / Jupyter lab / Weka / Mapbox Studio
 
-# risks and challenges and how you might meet these (we can discuss in the meeting)
+# Risks and challenges and how you might meet these (we can discuss in the meeting)
 
-# any further questions you have. 
+# Any further questions you have. 
 
