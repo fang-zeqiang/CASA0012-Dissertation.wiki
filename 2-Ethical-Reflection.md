@@ -1,4 +1,4 @@
-# New added
+# New added (From Max Nathan)
 
 The data for this project comes from OpenCorporates, a firm which aggregates company-level data from around the world [link to their website]. In this case, OpenCorporates have taken data from the UK Companies House register [link to Companies House]. As detailed by Nathan and Rosso (2015), all limited companies in the UK need to registers with Companies House when they are set up, and provide annual returns and financial statements. These include details of directors and company secretary, registered office address, shares and shareholders, as well as company type and principal business activity. Thus, all the data used here is already in the public domain.
 
@@ -11,7 +11,7 @@ Besides, this project will not cause discrimination of industries or job categor
 The leakage of companies' name and information will be protected. For example, in the reflection of the results section of academic research, the name and related information of the companies that moved may be revealed. Although this information may be open to the public you need to know that this information may be used by people with other ulterior motives. This project will desensitise the company name and information at the stage of chart presentation, such as using A, B, and C to replace them to achieve this purpose.
 
 
-# Ethical reflection Requirement
+# Ethical reflection Requirement (Very first stage)
 
 Ethical reflection - for Monday or before, please send me a short para of ethical reflection, explaining why the project does not need formal ethical review.
 
